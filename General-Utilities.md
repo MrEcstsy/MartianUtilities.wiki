@@ -4,7 +4,7 @@ This section will go over the methods in `GeneralUtils.php` and how to use them.
 use ecstsy\MartianUtilites\GeneralUtils;
 ```
 
-### getConfiguration
+# getConfiguration
 This is an optimized way of obtaining a configuration from your plugin, normally when calling a config, it would open a new instance, and in most cases this increases server load. This caches the config's for later use
 
 ```php
