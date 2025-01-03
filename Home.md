@@ -1,18 +1,5 @@
 **This is a walkthrough for each class and how to utilize them.**
 
-## Registering
-Register the library.
-
-```php
-use ecstsy\MartianUtilities\UtilityHandler;
-
-public function onEnable(): void {
-    if (!UtilityHandler::isRegistered()) {
-        UtilityHandler::register($this);
-    }
-}
-```
-
 ## General Utilities 
 This section will go over the methods in `GeneralUtils.php` and how to use them.
 
